@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kn1111.github.io/big-mega-giga-fireball/sitemap.xml
